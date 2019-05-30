@@ -1,3 +1,5 @@
+  Edit this page and put your name by the plugin you will write in preparation for the final.
+
    * command line connection to postgres from Django server that requires auth and at least reads from the db. 'update command'
 
    * python 'check version' command. 
