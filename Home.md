@@ -30,6 +30,6 @@ Https:
 
 Postgres DB
 
-   * Posgres is running (ps) - 
+   * Posgres is running (ps) - James 
    * script that does an update to a 'test' db - 
    * Log shipping and replication are functioning
