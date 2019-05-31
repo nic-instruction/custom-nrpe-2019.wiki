@@ -6,20 +6,20 @@
 
    * apache config test apachectl configtest, apache version test (separate from the check http plugin)
 
-NFS:
+NFS:Hoang
 
    * Client mount command (fstab), could r/w a file as well 
 
 LDAP:
 
-   * Configure existing or build new - chuan
+   * Configure existing or build new 
    * LDAP Security (test ldap ssl) 
 
 Service monitoring:
 
    * Making sure services are running via ps (monitor for zombies)
 
-Https:
+Https:dara
 
    * Monitor how many days until domain name expires
    * Monitor how many days until ssl cert expires 
