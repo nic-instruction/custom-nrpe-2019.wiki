@@ -2,7 +2,7 @@
 
    * command line connection to postgres from Django server that requires auth and at least reads from the db. 'update command'
 
-   * python 'check version' command. 
+   * Jamie - python 'check version' command. 
 
    * apache config test apachectl configtest, apache version test (separate from the check http plugin)
 
