@@ -15,7 +15,7 @@ NFS:Hoang
 LDAP:
 
    * Configure existing or build new - Chuan
-   * LDAP Security (test ldap ssl) 
+   * LDAP Security (test ldap ssl) - MNichols
 
 Service monitoring:
 
