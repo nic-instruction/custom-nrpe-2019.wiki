@@ -12,7 +12,7 @@ NFS:Hoang
 
 LDAP:
 
-   * Configure existing or build new 
+   * Configure existing or build new - Chuan
    * LDAP Security (test ldap ssl) 
 
 Service monitoring:
