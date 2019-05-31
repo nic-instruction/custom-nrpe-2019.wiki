@@ -6,7 +6,7 @@ Edit this page and put your name by the plugin you will write in preparation for
 
    * PRADIP apache config test apachectl configtest, apache version test (separate from the check http plugin)
 
-NFS:Hoang
+NFS:
 
    * Client mount command (fstab), could r/w a file as well 
 
@@ -22,7 +22,7 @@ Service monitoring:
 Https:
 
    * Monitor how many days until domain name expires dara
-   * Monitor how many days until ssl cert expires 
+   * Monitor how many days until ssl cert expires -Hoang
    * Logging into sites via https. (Curl)
    * Make Sure Syslog is writing (rsyslog) - koda
  
