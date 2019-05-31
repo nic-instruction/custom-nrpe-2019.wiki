@@ -19,9 +19,9 @@ Service monitoring:
 
    * Making sure services are running via ps (monitor for zombies)
 
-Https:dara
+Https:
 
-   * Monitor how many days until domain name expires
+   * Monitor how many days until domain name expires dara
    * Monitor how many days until ssl cert expires 
    * Logging into sites via https. (Curl)
    * Make Sure Syslog is writing (rsyslog) - koda
