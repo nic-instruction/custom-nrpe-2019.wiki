@@ -2,7 +2,7 @@
 
    * command line connection to postgres from Django server that requires auth and at least reads from the db. 'update command'
 
-   * Jamie B. - python 'check version' command. 
+   * python 'check version' command. 
 
    * apache config test apachectl configtest, apache version test (separate from the check http plugin)
 
@@ -24,7 +24,7 @@ Https:
    * Monitor how many days until domain name expires
    * Monitor how many days until ssl cert expires 
    * Logging into sites via https. (Curl)
-   * Make Sure Syslog is writing (rsyslog)
+   * Make Sure Syslog is writing (rsyslog) - koda
  
    * logrotate is running 
 
