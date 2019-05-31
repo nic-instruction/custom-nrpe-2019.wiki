@@ -4,7 +4,7 @@
 
    * Jamie - python 'check version' command. 
 
-   * apache config test apachectl configtest, apache version test (separate from the check http plugin)
+   * PRADIP apache config test apachectl configtest, apache version test (separate from the check http plugin)
 
 NFS:Hoang
 
