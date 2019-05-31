@@ -6,13 +6,13 @@
 
    * apache config test apachectl configtest, apache version test (separate from the check http plugin)
 
-NFS:Hoang
+NFS:
 
    * Client mount command (fstab), could r/w a file as well 
 
 LDAP:
 
-   * Configure existing or build new 
+   * Configure existing or build new - chuan
    * LDAP Security (test ldap ssl) 
 
 Service monitoring:
